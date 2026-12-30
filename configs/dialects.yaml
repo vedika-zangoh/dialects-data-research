@@ -26,7 +26,7 @@ dialects:
     slug: sora_srb
     iso_639_3: srb
     family: Austroasiatic (Munda)
-    primary_scripts: [Sorang Sompeng, Odia, Latin, Telugu]
+    primary_scripts: [Odia]
     alternate_names: [Savara, Saora]
     expected_tier: very_low
 
@@ -34,7 +34,7 @@ dialects:
     slug: tulu_tcy
     iso_639_3: tcy
     family: Dravidian
-    primary_scripts: [Kannada, Tigalari, Latin]
+    primary_scripts: [Kannada]
     alternate_names: [Tuluva]
     expected_tier: medium
 
@@ -59,7 +59,7 @@ dialects:
     iso_639_3: gon
     related_codes: [gno, esg, wsg]
     family: Dravidian
-    primary_scripts: [Devanagari, Telugu, Masaram Gondi, Gunjala Gondi]
+    primary_scripts: [Devanagari]
     alternate_names: [Northern Gondi, Southern Gondi, Adilabad Gondi]
     expected_tier: low
 
@@ -84,7 +84,7 @@ dialects:
     slug: kodava_kfa
     iso_639_3: kfa
     family: Dravidian
-    primary_scripts: [Kannada, Latin]
+    primary_scripts: [Kannada]
     alternate_names: [Coorgi, Kodagu, Kodava Takk]
     expected_tier: very_low
 
@@ -93,6 +93,6 @@ dialects:
     iso_639_3: pli
     iso_639_1: pi
     family: Indo-Aryan (Classical)
-    primary_scripts: [Devanagari, Latin, Sinhala, Thai, Myanmar]
+    primary_scripts: [Devanagari]
     alternate_names: [Pāli]
     expected_tier: high

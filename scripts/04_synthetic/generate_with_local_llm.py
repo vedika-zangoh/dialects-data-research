@@ -29,8 +29,8 @@ LOW_RESOURCE_DIALECTS = [
     {"slug": "rajasthani_raj", "name": "Rajasthani", "iso": "raj", "script": "Devanagari", "script_hint": "Devanagari script (Rajasthani / Marwari)"},
     {"slug": "gondi_gon", "name": "Gondi", "iso": "gon", "script": "Devanagari", "script_hint": "Devanagari script (Gondi)"},
     {"slug": "kodava_kfa", "name": "Kodava", "iso": "kfa", "script": "Kannada", "script_hint": "Kannada script (Kodava Takk)"},
-    {"slug": "sora_srb", "name": "Sora", "iso": "srb", "script": "Latin", "script_hint": "Latin transliteration (Sora / Savara)"},
-    {"slug": "pali_pli", "name": "Pali", "iso": "pli", "script": "Latin", "script_hint": "IAST Latin script (classical Pāli)"},
+    {"slug": "sora_srb", "name": "Sora", "iso": "srb", "script": "Odia", "script_hint": "Odia script (ଓଡ଼ିଆ) ONLY, no Latin letters"},
+    {"slug": "pali_pli", "name": "Pali", "iso": "pli", "script": "Devanagari", "script_hint": "Devanagari script (देवनागरी) ONLY, no Latin/IAST letters"},
 ]
 
 DOMAINS = [

@@ -36,16 +36,16 @@ Format: `Dialect (x) → English`
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| Na-gu maamsa ang-oo ishta illa. | I do not eat non-vegetarian food. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Naam eLLar-oo san-di bazaar-gi hall-om. | Let us go to the market together. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Dæm guru ãde bʰittæ aĩ. | The teacher came today. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Aykarre janne tingele potte? | How many months are in a year? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ŋu jūa khaliṭaṛa kaṛaṛa? | Have you eaten food? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Aykarre dinkanna edde. | There are seven days in a week. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Inn-oo en-nu od-und-i? | What are you cooking today? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| puṇḍa ḍiṛ-i ege raat-i puḍ-e. | The old tree does not fall in one night. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| geɗaŋ ɗaŋgəna paɗe, kaŋ ədɔŋ kaɗilla. | Speak the truth, even if it hurts. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| itaŋ əlliŋ guɗaŋ ədɔŋgəna boɗo. | We should support each other. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ବଜାରରୁ ଆଦା ବାଜିବାକୁ ଭୁଲିବ ନାହିଁ। | Don't forget to buy ginger from the market. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ମୋ ମାଅ ଗାଁରେ ସବୁଠାରୁ ଭଲ କୁମ୍ଭା ବଡ଼ା ବନାଏ। | My mother makes the best pumpkin fritters in the village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ସେ ପଢ଼ିବା ଜାଣେ ନାହିଁ। | He does not know how to read. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ସେ ବାଇଶ୍ ପଞ୍ଚ ବର୍ଷ ହେଲା। | She is twenty-five years old. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ତୋ ନାମ କଣ? | What is your name? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ଆମେ ଇତାବାରରେ ଭେଟ ହେବ। | We have to meet on Sunday. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ମୋର ମାଛ ତରକାରୀ ସହ ଭାତ ଖାଇବାକୁ ଭଲ ଲାଗେ। | I like to eat rice with fish curry. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ତୁେ ଖୁବ୍ ପୁରୁଣା କାହାଣୀ ଖୁଣ୍ଟିଆ ଓ ଶିକାରୀର ମନେ ପଡ଼େନେ? | Do you remember the old story of the hornbill and the hunter? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ମୋର ମତ ତୋର ମତଠାରୁ ଅଲଗା। | My opinion is different from yours. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ଜୀବନ ଛୋଟ, ସଦା ଖୁସିରେ ରହ। | Life is short, be happy always. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
 ## Tulu (`tcy`) — 6,071 pairs
 
@@ -152,18 +152,18 @@ Format: `Dialect (x) → English`
 | ನವಿಲೆ ಕಿಣಿಸ್ ಬಿತ್ತುನಗ್ ತಯಾರ್ ಉಂಡು. | The paddy field is ready for transplanting. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ಇನ್ನೆ ದೋಳ್ ಅತ್ತ್ಯೆ? | Did you cook rice today? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
-## Pali (`pli`) — 202 pairs
+## Pali (`pli`) — 200 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| Samatasāliṅga āhāro kāyaṃallaṃ karoti. | A balanced diet keeps the body strong. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Mā tena pathena gaccho, setu bhinno hoti. | Do not go that way, the bridge is broken. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Dhaññaṃ khettesu sippaṃ hoti. | The harvest is ready in the field. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| mā socayi, sabbaṃ kalyāṇaṃ bhavissati. | Don't be sad, everything will be all right. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| kissaṃ tvamimaṃ vikkhittosi? | Why are you so anxious? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Kiṃ idaṃ samayaṃ? | What time is it now? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Esu sopassa raso bahū sādhu. | The soup tastes very good. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ahānaṃ maññe āryānaṃ mettaṃ sahajātanti. | I believe that kindness is the nature of the noble ones. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Gamiko jirassa purisassa maghapathaṁ pucchi. | The traveller asked the way from an old man. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Phalena eva rukkho jānāti. | The tree is known by its fruit. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| मातिभुत्तं अक्कायि, कोट्ठাসं घायति। | Don't overeat, it harms the stomach. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| गामज्यट्ठो पञ्ञाया वदति। | The village elder speaks with wisdom. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| साლიक्षेत्तं हरीतकण्जं परिपूरणं अत्थि। | The paddy field is full of green shoots. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| मम मतिया इमं पटिपदा सप्पायं। | In my opinion, this is the right path. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| इस्सा छेवलं दुक्खं आनेति। | Jealousy brings only suffering. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| कतमे दिवसा सत्ताहे? | How many days are there in a week? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| कालतोलानि पत्तफल्यानि खातिभूता आरोग्यस्स। | We should eat seasonal fruits for good health. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| तुम्हकं उपकारं पति कतञ्ञूतामि। | I am grateful for your help. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| महागख्खस्मिं वामं पवत्तेथ। | Turn left at the big tree. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| पिण्डस्स भावो खणनमेव। | The proof of the pudding is in the eating. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 

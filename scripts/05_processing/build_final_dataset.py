@@ -51,7 +51,7 @@ def clean_text(text: str) -> str:
 
 
 WIKI_NOISE_RE = re.compile(r"(\{\{|\}\}|\[\[|\]\]|\$[0-9]+|Retrieved\s+\d|Archived from the original)", re.IGNORECASE)
-INDIC_SCRIPT_ISOS = {"bns", "mag", "tcy", "awa", "bra", "gon", "raj", "bho", "kfa"}
+INDIC_SCRIPT_ISOS = {"bns", "mag", "tcy", "awa", "bra", "gon", "raj", "bho", "kfa", "srb", "pli"}
 
 
 def has_non_ascii(text: str) -> bool:

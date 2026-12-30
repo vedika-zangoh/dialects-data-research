@@ -1,7 +1,7 @@
 # Final Dataset Summary (`Dialect → English`)
 
-- **Total Parallel Pairs**: **19,431** across all **11 dialects**
-- **Open-Source Pairs**: **18,032**
+- **Total Parallel Pairs**: **19,429** across all **11 dialects**
+- **Open-Source Pairs**: **18,030**
 - **Local LLM Synthetic Pairs (`qwen4-codex`)**: **1,399**
 - **Combined File**: `data/04_processed/combined/all_dialects-eng.jsonl`
 
@@ -17,4 +17,4 @@
 | 8 | **Rajasthani** | `raj` | **217** | 17 | 200 | `rajasthani_raj-eng.jsonl` |
 | 9 | **Bhojpuri** | `bho` | **3,689** | 3,689 | 0 | `bhojpuri_bho-eng.jsonl` |
 | 10 | **Kodava** | `kfa` | **199** | 0 | 199 | `kodava_kfa-eng.jsonl` |
-| 11 | **Pali** | `pli` | **202** | 2 | 200 | `pali_pli-eng.jsonl` |
+| 11 | **Pali** | `pli` | **200** | 0 | 200 | `pali_pli-eng.jsonl` |
