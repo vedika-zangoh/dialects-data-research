@@ -2,7 +2,7 @@
 
 provider: ollama
 base_url: http://localhost:11434/v1
-model: qwen2.5:7b-instruct  # Adjust based on locally available Ollama models
+model: qwen2.5:3b-instruct  # Sized for 8 GB RAM Mac (~2 GB disk, ~3 GB RAM)
 
 generation:
   temperature: 0.4
