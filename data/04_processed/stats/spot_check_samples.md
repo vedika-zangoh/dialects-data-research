@@ -2,168 +2,168 @@
 
 Format: `Dialect (x) → English`
 
-## Bundeli (`bns`) — 200 pairs
+## Bundeli (`bns`) — 260 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| ई सुन के मेरो मन टूटै लागलो है। | My heart is breaking hearing this. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| बड़इयन से ऐसे बात मत करू। | Don't talk to your elders like that. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| बैठ जावना। | Please sit down. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| गधे के क्या गादी राजा के? | What will the donkey do with the royal saddle? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| उत्तर तरफ़ से ठंडी हवा चली आ रही बा। | There is a cold wind blowing from the north. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| इस बेरा गेहूँ की फसल खूब बढ़िया लीगत बा। | The wheat crop is looking very good this time. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| आज दुकान में ताज़ा दही नइखे। | There is no fresh curd in the shop today. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| घर से दूर रहके हमके परिवार के याद आवे है। | I miss my family when I am away from home. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| नींदरी लाठी हड्डी तोड़े। | Even a weak stick can break a bone. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| पूरा परिवार बियाही में इकट्ठा हो गइलो। | The whole family gathered for the wedding. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| हर रत के ऊ टहलने जात बा। | Every night he goes for a walk. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| मई तुहार का एक पता ले आई। | I will bring you a leaf. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| इधर से बस स्टॉप कइले है? | Where is the bus stop from here? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| तू धान कब रोपत हईं? | When do you sow the paddy? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ई पोहा के स्वाद बहुत बढ़िया बा। | The taste of this poha is very good. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| चिंता मत कर, मैं हां हूं। | Don't worry, I am here. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| कवन सरका लेके चलें त जल्दी पहुँचें? | Which road should we take to reach early? | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| रत के का कइलु तुम्हार? | What did you do last night? | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| चलउ सुबह सुबह ही काम सुरु करईं। | Let us start the work early in the morning. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| मई का एक मछरी है आ तुहार दो। | I have one fish and you have two. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
 
 ## Magahi (`mag`) — 3,896 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| कला | Art | `open_source` (`opus:translatewiki`) |
-| दूगो भेक्टर स्किन दे हे: * २०११ - तटका रूप आउ ढ़ेर उपयोगिता सुधार साथे मोनोबुकके आधुनिक संस्करण । * २०२२ - WMF [https://www.mediawiki.org/wiki/Desktop_Improvements डेस्कटाप इम्प्रूवमेण्ट] परियोजनाके भागके रूपमे बनावल गेल भेक्टर । | Provides 2 Vector skins: * 2011 - The Modern version of MonoBook with fresh look and many usability improvements. * 2022 - The Vector built as part of the WMF [https://www.mediawiki.org/wiki/Desktop_Improvements Desktop Improvements] project. | `open_source` (`opus:translatewiki`) |
-| अनुमति दी | Allow | `open_source` (`opus:translatewiki`) |
-| लेक्सिकल वर्गक्षेत्र खाली न हो सके । | Lexical category field cannot be empty. | `open_source` (`opus:translatewiki`) |
-| सबकुछ | Everything | `open_source` (`opus:translatewiki`) |
-| अधूरा इन्पुट्। | Incomplete input. | `open_source` (`opus:translatewiki`) |
-| झलक | Preview | `open_source` (`opus:translatewiki`) |
-| बेकार शीर्षक | Bad title | `open_source` (`opus:translatewiki`) |
 | त्रुटि | Error | `open_source` (`opus:translatewiki`) |
 | ई सम्पादन अखनितक परीक्षित न हे | This edit has not yet been patrolled | `open_source` (`opus:translatewiki`) |
+| उद्धरण जोड़ी | Add a citation | `open_source` (`opus:translatewiki`) |
+| एकदम नीचे जायी | Move to bottom | `open_source` (`opus:translatewiki`) |
+| पन्नामे एगो सन्दर्भ जोड़ल गेल | A reference was added to the page | `open_source` (`opus:translatewiki`) |
+| अमान्य इकाई ID । | Invalid entity ID. | `open_source` (`opus:translatewiki`) |
+| घटित क्रममे सरियावी | Sort descending | `open_source` (`opus:translatewiki`) |
+| हटैत… | Removing… | `open_source` (`opus:translatewiki`) |
+| सदस्सनाम मे एगो वा एकसे बेसी बर्ण होवेके चाहि | Usernames cannot consist only of digits or punctuation | `open_source` (`opus:translatewiki`) |
+| हम्मर ध्यानसूचीमे कौनो पन्ना वा सञ्चिकामे परिवर्तन होवेपर हमरा ईमेल् करी | Email me when a page or a file on my watchlist is changed | `open_source` (`opus:translatewiki`) |
 
-## Sora (`srb`) — 200 pairs
+## Sora (`srb`) — 300 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| ବଜାରରୁ ଆଦା ବାଜିବାକୁ ଭୁଲିବ ନାହିଁ। | Don't forget to buy ginger from the market. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ମୋ ମାଅ ଗାଁରେ ସବୁଠାରୁ ଭଲ କୁମ୍ଭା ବଡ଼ା ବନାଏ। | My mother makes the best pumpkin fritters in the village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ସେ ପଢ଼ିବା ଜାଣେ ନାହିଁ। | He does not know how to read. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ସେ ବାଇଶ୍ ପଞ୍ଚ ବର୍ଷ ହେଲା। | She is twenty-five years old. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ତୋ ନାମ କଣ? | What is your name? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ଆମେ ଇତାବାରରେ ଭେଟ ହେବ। | We have to meet on Sunday. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ମୋର ମାଛ ତରକାରୀ ସହ ଭାତ ଖାଇବାକୁ ଭଲ ଲାଗେ। | I like to eat rice with fish curry. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ତୁେ ଖୁବ୍ ପୁରୁଣା କାହାଣୀ ଖୁଣ୍ଟିଆ ଓ ଶିକାରୀର ମନେ ପଡ଼େନେ? | Do you remember the old story of the hornbill and the hunter? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ମୋର ମତ ତୋର ମତଠାରୁ ଅଲଗା। | My opinion is different from yours. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ଜୀବନ ଛୋଟ, ସଦା ଖୁସିରେ ରହ। | Life is short, be happy always. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ମୋ ଦାତରେ ବହୁତ ବ୍ୟଥା ହେଉଛି। | My teeth are paining badly. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ଆଜି ତୁମେ କଣ କରୁଛ? | What are you doing today? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ସେ ପଢ଼ିବା ଜାଣେ ନାହିଁ। | He does not know how to read. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ମୋ ଦାଦି ଲାଗୁଆ ଚୋଖା ରନ୍ଧାଏ। | My grandmother cooks delicious rice cakes with lentils. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| କିନ୍ସର ମୋତେ କାଟିଲା। | The dog bit me. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| ତୁମ୍ଭର ସଢ଼ି ମୋତେ ଦିଅ। | Give me your hand. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| ବେଶି ଜଙ୍କ ଫୁଡ ଖାଇବା ନକର। | Don't eat too much junk food. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ପର୍ବତ ମେଘରେ ଢାଙ୍କି ରହିଛି। | The mountain is covered with clouds. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ସେହି ମଣ୍ଡ୍ରାର ମ୭ ଛୋଟ। | The nose of that person is small. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
 
 ## Tulu (`tcy`) — 6,071 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| ಉಲ್ಲೇಕೊತ ಪುದಾರ್ | Reference name | `open_source` (`opus:translatewiki`) |
-| ಈ ಪಠ್ಯ ತಡೆನ್ ಕುಡ ಸಂರಚಣೆ ಮಲ್ಪೆರೆ, ಸೇರಾವ್, ದೆತ್ತ್ ಬುಡು, ಅತ್ತಂಡ ವಿಭಾಗೊಲೆನ್ ಕುಡ ಒತ್ತರೆ ಮಲ್ಪು. | Add, remove, or reorder sections to reconfigure this text block. | `open_source` (`opus:translatewiki`) |
-| ಈರೆನ ಬೂಕುಗು ಇತ್ತೆದ ವಿಕಿ ಪುಟೊನು ಸೇರಾಲೆ | Add the current wiki page to your book | `open_source` (`opus:translatewiki`) |
-| ಸಾಮಗ್ರಿ | Cargo | `open_source` (`opus:translatewiki`) |
-| ಈರೆನ ಪಂತೊನು ಆಯ್ಕೆ ಮಲ್ಪುಲೆ | Select your contest | `open_source` (`opus:translatewiki`) |
-| ವಾರೋಲು | Weeks | `open_source` (`opus:translatewiki`) |
-| ಸೂಚಕ | Indicators | `open_source` (`opus:translatewiki`) |
-| ಸಿಸ್ಟಮ್ ಸಂದೇಶೊನು ತೂಲೆ | View the system message | `open_source` (`opus:translatewiki`) |
-| ರಿಷಬ್ ಶೆಟ್ಟಿ ಜುಲೈ ೭,೧೯೮೩ಡ್ ಕರ್ನಾಟಕದ ಉಡುಪಿ ಜಿಲ್ಲೆದ ಕುಂದಾಪುರ ತಾಲೂಕುದ ಕೆರಾಡಿ ಗ್ರಾಮೊಡು ಬಂಟೆರೆನ ಇಲ್ಲಡ್ ಪುಟ್ಟಿಯೆರ್. [೧] [೨] [೩] [೪] ಕರ್ನಾಟಕದ ಉಡುಪಿ ಜಿಲ್ಲೆದ ಕುಂದಾಪುರೊಡ್ದ್ ಶಾಲೆದ ಶಿಕ್ಷಣ ಮಲ್ತೆರ್ ಬೊಕ್ಕ ಬಿ.ಕಾಮ್ ಮಲ್ಪೆರೆ ಬೆಂಗಳೂರುದ ವಿಜಯ ಕಾಲೇಜ್ ಡ್ ಸೇರ್ದೆರ್. ಕುಂದಾಪುರೊಡು ಯಕ್ಷಗಾನ ನಾಟಕ ಮಲ್ತೊಂದು ತನ್ನ ನಾಟಕ ಯಾತ್ರೆನ್ ಸುರು ಮಲ್ತೆರ್ . ಬೆಂಗಳೂರುಡು ಕಲ್ಪುನ ಪೊರ್ತುಡು ನಾಟಕೊಲೆಡ್ ಕ್ರಿಯಾಶೀಲವಾದ್ ಪಾಲ್ ಪಡೆಯೆರ್. ಅರೆನ ಬೇಲೆಗ್ ಆರ್ ಮೆಚ್ಚುಗೆ ಪಡೆಯೆರ್ ಬೊಕ್ಕ ಈ ನಾಟಕೊಲೆಡ್ ಯಶಸ್ಸು ಆರ್ ನಟನೆನ್ ವೃತ್ತಿಪರ ವೃತ್ತಿಯಾದ್ ಮುಂದುವರಿಸೆರೆ ಪ್ರೋತ್ಸಾಹ ಕೊರ್ತೆರ್. ಉಂದೆಡ್ದ್ ಬೊಕ್ಕ ಆರ್ ಪುದರ್ ಬತ್ತಿನಿ[೫] | Rishab Shetty was born on 7 July 1983 in Keradi Village in Kundapura Taluk of Udupi District, Karnataka to a Bunt family.[4][5][6][7] He did his schooling from Kundapura in Udupi district, Karnataka and later joined Vijaya College, Bengaluru to pursue B.Com. He started his theatre journey by doing yakshagana plays in Kundapura. He actively participated in plays while studying in Bengaluru. | `open_source` (`opus:wikimedia`) |
-| ಮಲ್ಲ ಅಕ್ಷರೊಗು | to UPPER CASE | `open_source` (`opus:translatewiki`) |
+| ಬೂಕುದ ಪುಟೊನು ನಾಡರೆ ಆಯಿಜಿ. | Could not find book page. | `open_source` (`opus:translatewiki`) |
+| ಬುಡುಗಡೆದ ಟಿಪ್ಪಣಿಲು | Release notes | `open_source` (`opus:translatewiki`) |
+| ಮಾತ ಮಾಹಿತಿಲೆನ್ ನಾಡ್‍ಲೆ (ಪಾತೆರದ ಪುಟೊಲ ಸೇರ್ದ್) | Search all of content (including talk pages) | `open_source` (`opus:translatewiki`) |
+| ಪೊಸತ್ತ್ | newest | `open_source` (`opus:translatewiki`) |
+| ಈ ಪುಟೊನ್ ಮಾಜಾಲೆ | delete this page | `open_source` (`opus:translatewiki`) |
+| ಮಾಜಾಯಿನ ಚರಿತ್ರೆ | Deleted history | `open_source` (`opus:translatewiki`) |
+| ಸದಸ್ಯೆರೆನ ಪುಟೊ | User page | `open_source` (`opus:translatewiki`) |
+| ದೋಷದ ಜಾಗೆಲೆನು ತೋಜಾಲೆ | Show error location | `open_source` (`opus:translatewiki`) |
+| ಮಾನಾದಿಗೆದ ಸಂಪಾದನೆ | Valid edit | `open_source` (`opus:translatewiki`) |
+| ಒಂಜಡ್ದ್ ಜಾಸ್ತಿ <pagelist /> ಟ್ಯಾಗ್‌ನ್ ಮೂಲ ವಿಕಿಪಟ್ಯೊಡ್ ಪತ್ತೆ ಮಲ್ತೆರ್. | More than one <pagelist /> tag was detected in the source wikitext. | `open_source` (`opus:translatewiki`) |
 
 ## Awadhi (`awa`) — 4,357 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| आप यहि कर्य काम का नाय चलाय सकतें। | You are not allowed to execute this action. | `open_source` (`opus:translatewiki`) |
-| वैश्विक खाता स्थिति: | Global account: | `open_source` (`opus:translatewiki`) |
-| इ पन्ना सुरक्षित है । आप एकर स्रोत देख सका जात है । | This page is protected. You can view its source | `open_source` (`opus:translatewiki`) |
-| खाता निर्माण के प्रकार: | Type of account creation: | `open_source` (`opus:translatewiki`) |
-| अपने हिसाब कै | Custom | `open_source` (`opus:translatewiki`) |
-| कृपया चिन्हित जगह को ठीक कर दुबारा प्रयास करें। | Please correct the marked fields and try again. | `open_source` (`opus:translatewiki`) |
-| दुईठु पुनर्निर्देश | Double redirects | `open_source` (`opus:translatewiki`) |
-| डेटा सञ्चालन कय मिति अव समय | Date and time of data generation | `open_source` (`opus:translatewiki`) |
-| लम्मा पन्ना | Long pages | `open_source` (`opus:translatewiki`) |
-| आई॰डी॰ | ID | `open_source` (`opus:translatewiki`) |
+| (लाग जानकारी हटाइ गय) | (log details removed) | `open_source` (`opus:translatewiki`) |
+| अपने खाता में कुल समूह कय शामिल करा जाय | Add all groups to own account | `open_source` (`opus:translatewiki`) |
+| अमान्य अथवा अनुपस्थित अवतरण। या तो आप ग़लत कड़ी प्रयोग कर रहे हैं, या यह अवतरण पुनर्स्थापित किया जा चुका है, अथवा इसे लेखागार से हटा दिया गया है। | Invalid or missing revision. You may have a bad link, or the revision may have been undeleted or removed from the archive. | `open_source` (`opus:translatewiki`) |
+| क्यामरा मोडल | Camera model | `open_source` (`opus:translatewiki`) |
+| एक अनोखा विवरण शीर्षक इस फ़ाइल हेतु डालें, जी इसे फ़ाइल के रूप में दिखाये। आप इसके लिए साधारण भाषा और रिक्त स्थान का उपयोग कर सकते हैं। फ़ाइल प्रारूप को न जोड़ें। | A unique descriptive title for the file, which will serve as a filename. You may use plain language with spaces. Do not include the file extension. | `open_source` (`opus:translatewiki`) |
+| प्रदान करी गय श्रेणी अमान्य अहै। | The provided category is invalid. | `open_source` (`opus:translatewiki`) |
+| चेतावनी: | Warnings: | `open_source` (`opus:translatewiki`) |
+| (कुल चिप्पी हटावा जाए) | (remove all tags) | `open_source` (`opus:translatewiki`) |
+| <strong>से जुड़ने वाले पृष्ठ</strong> चयनित पृष्ठ | <strong>Pages linking to</strong> the selected page | `open_source` (`opus:translatewiki`) |
+| देखात है | Visible | `open_source` (`opus:translatewiki`) |
 
-## Braj (`bra`) — 200 pairs
-
-| Source (`x`) | Target (`English`) | Origin |
-| :--- | :--- | :--- |
-| हमरी दादी उस गाँव में नदी के किनार रैहिनी। | My grandmother lives near the river in that village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| हम दुघरै में काज ख़तम करींले। | We will finish the work in two hours. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| हार के वृछ तेज हवा मेँ झुकै लागै. | The coconut tree bends in the strong wind. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| थोड़ी देर बैठी जाइए। | Sit down for a while. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| अण्डा फटै से पहिले मुर्गी न गिनो। | Do not count your chickens before they hatch. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| औसधि बड़ो काम कर्यो। | The medicine has worked well. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| मैँ नानी के हाथौँ खाना बनाना सीख्यौ। | I learned to cook from my mother. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| मारी बिहोनि अतिथिन्हन री भाँवन भोजन बनायो है। | My wife has prepared food according to the guests' taste. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| सरपँच ने सभकेन ग्राम सभा में बुलाइयो। | The sarpanch called everyone to the village meeting. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| मारी माई सारो गाँव में सौ भटिठे बनाय है। | My mother makes the best roti in the whole village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-
-## Gondi (`gon`) — 200 pairs
+## Braj (`bra`) — 300 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| आव काल्‌गे नेहोरो वेर आवें। | I will come tomorrow morning. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| बरस मा ने बैठ। | Do not sit in the rain. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| आज अहं कज्जान गेलां । | I am very happy today. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ए बरस्‌ल्‌गे बारा महीनो अक्‌गे। | There are twelve months in a year. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| नइयां दादी हर सांज कथा कय्यां जा। | My grandmother tells stories every evening. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| अगोल्‌गे दह रुपया अक्‌गे। | I have ten rupees. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| टमाटरगें एक किलोगो कोनी दाम? | How much is the tomato per kilo? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| गाव जंगलावर जिय्ये छे। | The village lives by the forest. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| चिंता मत करु, हां इड्के अर्‌को। | Don't worry, I am here. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| नेरति नींद बुरी लेर्‌कोर्? | Did you sleep well last night? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| भगवान तोहार भलो करै। | May God bless you. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| आज मैं अपने हाथरें गट्ठी की सब्जी बनावोंगी। | Today I will make gatte ki sabzi with my own hands. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| दरख्त के मोटी छाल बा। | The tree has thick bark. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| अपनी सेहत को खयाल रक्खौ। | Take care of your health. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| इइ दरख्त के जड़ खूब गहिर बाड़े। | The roots of this tree are very deep. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| बालक हर दिन अंगन में गिल्ली-डंडा खेलहिनी। | The children play gilli-danda in the courtyard every day. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| एक किलो चावल को कितनो दाम है? | How much does one kilo of rice cost? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| हमनै हर दिन सीखतै रहै चाइए। | We should keep on learning every day. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| मंदिर कोन मोर हइ? | Which side is the temple? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| रउआ काल रात चंदा देखन? | Did you see the moon last night? | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
 
-## Rajasthani (`raj`) — 217 pairs
+## Gondi (`gon`) — 300 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| अमै दो घण्टै मां कामो पुरै कर्यो. | We finished the work in two hours. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| आज काल एक किलो टमाटर कैको पइंदा? | How much does one kilo of tomatoes cost these days? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| कुवें के पास घड़ो साबुत रhenगो. | The pot must stay whole near the well. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| हूँ हरै साऱै हड़ैयरै सुबै बाजरी नी रोटी सफ़ेद मक्खन अर गुड़ खैणो हो। | We cook bajra roti with white butter and gur every winter morning. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| कैं जावां हो? | Where are you going? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| माई साऱै गाँवै चो दाल बाटी चूरमा बनीडी आखै बनीडी बनीडी बणाडी। | My mother makes the best dal baati churma in the whole village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| तोंरो परिवार कैवो छै? | How is your family? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| इथेथी नजदीकी बस स्टान्ड कै है? | Where is the nearest bus stand from here? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| के अचार बच्योसी के? | Is there any leftover pickle? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| उदयपुरै खातिर आखरी बस जा चुकी है। | The last bus for Udaipur has already left. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| काजरां कुण्ड केन खेलतानानान। | The children are playing near the pond. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ए बाटुयां बाजार कित्ते दूर? | How far is the market from here? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| घरल मंडाव बुरको? | Is everything okay at home? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| नाग्यो अक्का अम्बागे कदा अम्बदिन्? | When will your brother come home? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| औषधि ऊन। | Drink the medicine. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| रेंडु पेड्डा लोकुर वा। | Two big people are there. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| अहंक अँधियारल भय लाग्दु अे । | I am scared of the dark. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ए आजी अविगाल् पुरानी कथा क्हायति अविगाल्। | My grandmother tells old stories every night. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| बोत्तिग लोकुर पेड्डा वा। | All the people are big. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| ज़मीयार अनेर मड़ईगार सांज मड़ई मड़ई काम करदिआ। | The farmer works from morning to evening. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+
+## Rajasthani (`raj`) — 317 pairs
+
+| Source (`x`) | Target (`English`) | Origin |
+| :--- | :--- | :--- |
+| मौसम मां गेंहूँ मोरी बुवाई मत करो। | Don't sow wheat too late in the season. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| तारो छोटो भाई अज कइं ग्यो? | Where did your younger brother go these days? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| मेरी राय में, आम को उधै न जाणो चाइजै। | In my opinion, we should not go there. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| तूं ओठे रह। | You stay there. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| उस दुकानै चो चावल न खरीवो, उणै चो गुण खराबसी। | Don't buy rice from that shop, their quality is bad. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| रोखडो रो पान गिर्यो। | The leaf fell from the tree. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| तों कैवां हो? | How are you? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| राजस्थानी | English | `open_source` (`opus:translatewiki`) |
+| ताज़ी घी बचीसी के? | Do you have fresh ghee left? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| पूणो रो मारो हर साल मेळो लागै है। | There is a fair every year on the day of full moon. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
 ## Bhojpuri (`bho`) — 3,689 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| लंबाई: 16.95 किमी | Length: 16.95 km | `open_source` (`opus:wikimedia`) |
-| थावे में एगो रेलवे स्टेशन, थावे जंक्शन बा, जे उत्तर पूर्वी रेलवे के अंतर्गत आवेलाl। ई जंक्शन गोरखपुर से लगभग 71 किमी दूर बाटे। [1] ई गोरखपुर - कप्तानगंज - पड़रौना- सिवान लाइन पर पड़े ला। | Thawe has a railway station, Thawe Junction, which comes under North Eastern Railways. This junction is about 71 km from Gorakhpur.[2] It comes between Gorakhpur - Kaptanganj - Padrauna - Siwan route. | `open_source` (`opus:wikimedia`) |
-| असली नाम | Real name: | `open_source` (`opus:translatewiki`) |
-| छिपावल जाय | Hide | `open_source` (`opus:translatewiki`) |
-| ईमेल पता बदलीं भा हटाईं | Change or remove email address | `open_source` (`opus:translatewiki`) |
-| बुध | Wednesday | `open_source` (`opus:translatewiki`) |
-| मेटाडाटा | Metadata | `open_source` (`opus:translatewiki`) |
-| इरमिंगर सागर समुंदर के धारा महासागरीय गायर भौतिक समुद्र विज्ञान | Irminger Sea Ocean currents Oceanic gyres Physical oceanography | `open_source` (`opus:wikimedia`) |
-| समीक्षा करीं | Review | `open_source` (`opus:translatewiki`) |
-| सौर मान | Saura māna | `open_source` (`opus:wikimedia`) |
+| बिना समीक्षित पन्ना | Unreviewed pages | `open_source` (`opus:translatewiki`) |
+| (नया) | (New) | `open_source` (`opus:translatewiki`) |
+| ईमेल पता कन्फर्म करीं | Confirm email address | `open_source` (`opus:translatewiki`) |
+| धान के खेत में पारंपरिक पानी के टरबाइन का उपयोग कर रहल किसान | Farmers using traditional water turbines in a rice field | `open_source` (`opus:wikimedia`) |
+| एही तरीका से 'प्रति मिले' शब्द भा '‰' चिन्ह के इस्तेमाल से, कवनो संख्या के 1,000 में से हिस्सा के रूप में भी व्यक्त कइल जा सकेला। | (Similarly, one can also express a number as a fraction of 1,000, using the term "per mille" or the symbol "‰".) | `open_source` (`opus:wikimedia`) |
+| मछरी मारे वाला नौकायान कौनों नाइ भा जहाज होखे लें जिनहन के इस्तेमाल समुंद्र, झील भा नदी में मछरी पकड़े खातिर होला। कई गो अलग अलग तरह के अइसन नौकायान सभ के इस्तेमाल व्यावसायिक, कारीगरी आ मनोरंजन खाती मछरी पकड़े में होखे ला। | A fishing vessel is a boat or ship used to catch fish in the sea, or on a lake or river. Many different kinds of vessels are used in commercial, artisanal and recreational fishing. | `open_source` (`opus:wikimedia`) |
+| भाषा: | Language: | `open_source` (`opus:translatewiki`) |
+| धियानसूची देखीं आ संपादित करीं | Edit watchlist | `open_source` (`opus:translatewiki`) |
+| टेलीविजन में, वाइटीटी ड्रामेडी सीरीज रिजर्वेशन डॉग्स के सह-निर्माता आ कार्यकारी निर्माता बाड़ें, आ कॉमेडी आवर फ्लैग मीन्स डेथ में निर्देशन, कार्यकारी निर्माता, आ अभिनय कइले बाड़ें। द मंडलोरियन सीरीज के एगो एपिसोड के निर्देशन के अलावा ऊ किरदार आईजी-11 के आवाज भी दिहलें, जेकरा खातिर इनके आउटस्टैंडिंग कैरेक्टर वॉयस-ओवर परफॉर्मेंस खातिर प्राइमटाइम एमी अवार्ड खातिर नामांकित कइल गइल। | In television, Waititi co-created and executive produces the dramedy series Reservation Dogs, and directs, executive produces, and stars in the comedy Our Flag Means Death. In addition to directing an episode of the series The Mandalorian, he also voiced the character IG-11, for which he was nominated for the Primetime Emmy Award for Outstanding Character Voice-Over Performance. | `open_source` (`opus:wikimedia`) |
+| छोड़ के हटीं | Quit | `open_source` (`opus:translatewiki`) |
 
-## Kodava (`kfa`) — 199 pairs
-
-| Source (`x`) | Target (`English`) | Origin |
-| :--- | :--- | :--- |
-| ಲೆಕ್ಕ ಎನ್ನಾಂಕು ಕಣ್ಣು ಮುಚ್ಚ್ ನಂಬ್ ಬಡಬೋ. | Don't trust everyone blindly. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಅವನ್ ಬಹಳ ಕೋಪ ಉಂಡು. | He is very angry. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಇನ್ನೆ ದಿನ ಹವಾಮಾನ ಬಹಳ ಚೆಂದ ಉಂಡು. | The weather is very nice today. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಒಂಜೊ ದಿನ ಕೈಲ್ಪೌಡಿ ಹಬ್ಬ ಮಲ್ಪುನಿ. | The Kailpoudi festival is celebrated in the ninth day. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ನನ್ನ ಮನೆ ಕಠಿಣ ಆತಿUndu. | My heart feels heavy. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಒಂಚಿ ಕಿಲೊ ದೋಳ್ ಗುತ್ತ್? | How much is one kilo of rice? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಲಾಯಿಶ್ ಐಟ್ ಐಂಟು ಮುಚ್ಚುನ. | The office closes at five. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಪೊಸಂಕ ಕಾಡಿಟ್ ರುಚಿ ಉಪ್ಪುಂಡು. | The old betel leaf still carries flavour. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ನವಿಲೆ ಕಿಣಿಸ್ ಬಿತ್ತುನಗ್ ತಯಾರ್ ಉಂಡು. | The paddy field is ready for transplanting. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಇನ್ನೆ ದೋಳ್ ಅತ್ತ್ಯೆ? | Did you cook rice today? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-
-## Pali (`pli`) — 200 pairs
+## Kodava (`kfa`) — 299 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| मातिभुत्तं अक्कायि, कोट्ठাসं घायति। | Don't overeat, it harms the stomach. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| गामज्यट्ठो पञ्ञाया वदति। | The village elder speaks with wisdom. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| साლიक्षेत्तं हरीतकण्जं परिपूरणं अत्थि। | The paddy field is full of green shoots. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| मम मतिया इमं पटिपदा सप्पायं। | In my opinion, this is the right path. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| इस्सा छेवलं दुक्खं आनेति। | Jealousy brings only suffering. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| कतमे दिवसा सत्ताहे? | How many days are there in a week? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| कालतोलानि पत्तफल्यानि खातिभूता आरोग्यस्स। | We should eat seasonal fruits for good health. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| तुम्हकं उपकारं पति कतञ्ञूतामि। | I am grateful for your help. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| महागख्खस्मिं वामं पवत्तेथ। | Turn left at the big tree. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| पिण्डस्स भावो खणनमेव। | The proof of the pudding is in the eating. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಪ್ರತಿ ಕಾಲು ಮಿತ್ತ್ ಬಿಚ್ಚ ನೀರ್ ಕುಡಿ. | Drink warm water every morning. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಕಲ್ಲುನ ಬಹುತ್ ಮುಖ್ಯ. | Education is very important. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಮಯಿಲ ತೋಪಟ ಕೆಳಗ ಬತ್ತಂಡು. | The peacock feather fell down. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| ಸುੱಡು ಪಿಂಡೆರ್ ರಜೆಡ್ ಬೊಕ್ಕು ಬರ್ಪುನಿ. | My cousins come to visit during holidays. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ತನ್ನ ಕಣ್ಣು ಸುಂದರ ಉಂಡು. | She has beautiful eyes. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| एन् ಅಜ್ಜ ಇಪ್ಪೊಡೆ ಬೆಂಗಳೂರುಡು ಉಪ್ಪಾವು. | My uncle lives in Bengaluru now. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಆಸೆ ಉಪ್ಪಡ್ ಮಾರ್ಗ ಉಪ್ಪುಂಡು. | Where there is a will, there is a way. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಇನ್ನೆ ನನ್ನ ಭಯ ಪೋಯ್ಂಡು. | My fear has gone away now. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ನಿನ್ ಅಮ್ಮ ಬೆಳಗ್ಗೆನ್ ಯಾನ್ ಪಾಚ್‌ದಾ? | What did your mother make for breakfast? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಎನ್ ನಾ ಪನ್ಪುನ ಕಟ್ಟಿಂ ಬುಕ್ಕು ದಿನಾ ಲಾಯಿಶ್ ಪೋಪುನ. | I go to the office every morning. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+
+## Pali (`pli`) — 299 pairs
+
+| Source (`x`) | Target (`English`) | Origin |
+| :--- | :--- | :--- |
+| विपयोगो पिहेति मनं वड्ढति। | Absence makes the heart grow fonder. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| सस्स उण्हज्वरो उप्पज्जति। | He has a high fever. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| एकं योजनं उजुगं गच्छाति। | Walk straight ahead for one league. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| आत्मनं रक्खुं। | Take care of yourself. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| मिगो वनस्मिं चवति। | The deer died in the forest. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| केनचित्पि न भयं करणीयं। | Don't be afraid of anything. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| पुण्णमा चोदसम्यां दिवसे होति। | The full moon falls on the fifteenth day. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| सूकरस्स दन्तो ओदतो होति। | The tooth of the pig is white. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| पणिअट्ठिन्ति अट्ठि भिज्जति। | The bone of the hand is broken. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
+| बालस्स द्बे दन्ता अहिसं। | The child has two teeth. | `llm_synthetic` (`local_llm:qwen4-codex+lexibank:asjp`) |
 
