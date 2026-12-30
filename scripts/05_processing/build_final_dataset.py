@@ -12,6 +12,7 @@ and exports:
 
 import json
 import random
+import re
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -49,10 +50,22 @@ def clean_text(text: str) -> str:
     return " ".join(unicodedata.normalize("NFC", str(text)).strip().split())
 
 
-def is_valid_pair(src: str, tgt: str) -> bool:
+WIKI_NOISE_RE = re.compile(r"(\{\{|\}\}|\[\[|\]\]|\$[0-9]+|Retrieved\s+\d|Archived from the original)", re.IGNORECASE)
+INDIC_SCRIPT_ISOS = {"bns", "mag", "tcy", "awa", "bra", "gon", "raj", "bho", "kfa"}
+
+
+def has_non_ascii(text: str) -> bool:
+    return any(ord(ch) > 127 for ch in text)
+
+
+def is_valid_pair(src: str, tgt: str, iso: str = "") -> bool:
     if len(src) < 2 or len(tgt) < 2:
         return False
     if src.lower() == tgt.lower():
+        return False
+    if WIKI_NOISE_RE.search(src) or WIKI_NOISE_RE.search(tgt):
+        return False
+    if iso in INDIC_SCRIPT_ISOS and not has_non_ascii(src):
         return False
     if len(src) > 30 and len(tgt) > 30:
         ratio = max(len(src), len(tgt)) / max(1, min(len(src), len(tgt)))
@@ -77,7 +90,7 @@ def main():
                 rec = json.loads(line)
                 src = clean_text(rec.get("source_text", ""))
                 tgt = clean_text(rec.get("target_text", ""))
-                if not is_valid_pair(src, tgt):
+                if not is_valid_pair(src, tgt, rec.get("source_lang_code", "")):
                     continue
                 rec["source_text"] = src
                 rec["target_text"] = tgt

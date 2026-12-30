@@ -17,25 +17,28 @@ Format: `Dialect (x) → English`
 | नींदरी लाठी हड्डी तोड़े। | Even a weak stick can break a bone. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | पूरा परिवार बियाही में इकट्ठा हो गइलो। | The whole family gathered for the wedding. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
-## Magahi (`mag`) — 4,928 pairs
+## Magahi (`mag`) — 3,896 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| रस्ता बिन्दु | Way Node | `open_source` (`opus:translatewiki`) |
-| $1 से | from $1 | `open_source` (`opus:translatewiki`) |
-| मार्गदर्शक | Guides | `open_source` (`opus:translatewiki`) |
-| इण्डेण्टेड पाठ | Indented text | `open_source` (`opus:translatewiki`) |
-| अपनेद्वारा प्रदान कैल कारण एगो ईमेल् पता हलै । यदि ई इच्छा हे त तनी "खाता बनावी" पर पुनः क्लिक करी | The reason you entered was an email address. If this is intended, please click "create account" again | `open_source` (`opus:translatewiki`) |
-| खाता नै हे? | Don't have an account? | `open_source` (`opus:translatewiki`) |
-| सभ पन्ना | All pages | `open_source` (`opus:translatewiki`) |
-| {{GENDER:$2\|अपने}} अखनि अखनि {{GENDER:$2\|अपन}} सौमा सम्पादन कैली हे; {{GENDER:$2\|अपनेके}} हृदयपुर्बक धन्यबाद ! | {{GENDER:$2\|You}} just made {{GENDER:$2\|your}} hundredth edit; thank {{GENDER:$2\|you}} very much! | `open_source` (`opus:translatewiki`) |
-| परिवर्तनके प्रकार | Type of change | `open_source` (`opus:translatewiki`) |
-| सञ्चिका अबतरण, परिवर्तित, स्थानान्तरित करी | Upload, replace, and move files | `open_source` (`opus:translatewiki`) |
+| कला | Art | `open_source` (`opus:translatewiki`) |
+| दूगो भेक्टर स्किन दे हे: * २०११ - तटका रूप आउ ढ़ेर उपयोगिता सुधार साथे मोनोबुकके आधुनिक संस्करण । * २०२२ - WMF [https://www.mediawiki.org/wiki/Desktop_Improvements डेस्कटाप इम्प्रूवमेण्ट] परियोजनाके भागके रूपमे बनावल गेल भेक्टर । | Provides 2 Vector skins: * 2011 - The Modern version of MonoBook with fresh look and many usability improvements. * 2022 - The Vector built as part of the WMF [https://www.mediawiki.org/wiki/Desktop_Improvements Desktop Improvements] project. | `open_source` (`opus:translatewiki`) |
+| अनुमति दी | Allow | `open_source` (`opus:translatewiki`) |
+| लेक्सिकल वर्गक्षेत्र खाली न हो सके । | Lexical category field cannot be empty. | `open_source` (`opus:translatewiki`) |
+| सबकुछ | Everything | `open_source` (`opus:translatewiki`) |
+| अधूरा इन्पुट्। | Incomplete input. | `open_source` (`opus:translatewiki`) |
+| झलक | Preview | `open_source` (`opus:translatewiki`) |
+| बेकार शीर्षक | Bad title | `open_source` (`opus:translatewiki`) |
+| त्रुटि | Error | `open_source` (`opus:translatewiki`) |
+| ई सम्पादन अखनितक परीक्षित न हे | This edit has not yet been patrolled | `open_source` (`opus:translatewiki`) |
 
 ## Sora (`srb`) — 200 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
+| Na-gu maamsa ang-oo ishta illa. | I do not eat non-vegetarian food. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| Naam eLLar-oo san-di bazaar-gi hall-om. | Let us go to the market together. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| Dæm guru ãde bʰittæ aĩ. | The teacher came today. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | Aykarre janne tingele potte? | How many months are in a year? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ŋu jūa khaliṭaṛa kaṛaṛa? | Have you eaten food? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | Aykarre dinkanna edde. | There are seven days in a week. | `llm_synthetic` (`local_llm:qwen4-codex`) |
@@ -43,39 +46,36 @@ Format: `Dialect (x) → English`
 | puṇḍa ḍiṛ-i ege raat-i puḍ-e. | The old tree does not fall in one night. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | geɗaŋ ɗaŋgəna paɗe, kaŋ ədɔŋ kaɗilla. | Speak the truth, even if it hurts. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | itaŋ əlliŋ guɗaŋ ədɔŋgəna boɗo. | We should support each other. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Bʰanã bʰutur ãkʰãr bʰalãõai. | Learning is very good. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Samb'e habba banji jani. | Sleep well at night. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Od-in-ginta muuja sar-e aakul-na kulla. | Wash the rice three times before cooking. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
-## Tulu (`tcy`) — 7,045 pairs
+## Tulu (`tcy`) — 6,071 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| ಹೆಚ್ಚಿನ ಆಯ್ಕೆಲು | More actions | `open_source` (`opus:translatewiki`) |
-| ಮುಲ್ಪ ದಾಲಲ ಇಜ್ಜಿ | Nothing here yet | `open_source` (`opus:translatewiki`) |
-| ಪಿರ ಜೋಡಿಸಾಲೆ | reset | `open_source` (`opus:translatewiki`) |
-| ಮಿತ್ತ್‌ದ ವಾಕ್ಯೊಡು ಬ್ರಹ್ಮಲೋಕ ಪಂಡ ಒಂಜಿ ಶಾಶ್ವತೊ ವೈಕುಂಠ ಪಂಡ್ದ್ ತೋಜುಂಡು. ಉಂದು ಬೌತಿಕ ಲೋಕೊಡು ಸ್ರಿಸ್ಟಿ ಆತ್‌ಜಿ. ಅತ್ತಂದೆ ನೆಲೆಯಾತ್‌ಜಿ. ಬುಕ್ಕೊ ಪರಮಾತ್ಮನ ಇಲ್ಲ್ ಆದುಂಡು. | The above statement shows that Brahmaloka is an eternal Vaikuntha that is neither created nor located within the material realm and is a home for the Supreme Soul. | `open_source` (`opus:wikimedia`) |
+| ಉಲ್ಲೇಕೊತ ಪುದಾರ್ | Reference name | `open_source` (`opus:translatewiki`) |
+| ಈ ಪಠ್ಯ ತಡೆನ್ ಕುಡ ಸಂರಚಣೆ ಮಲ್ಪೆರೆ, ಸೇರಾವ್, ದೆತ್ತ್ ಬುಡು, ಅತ್ತಂಡ ವಿಭಾಗೊಲೆನ್ ಕುಡ ಒತ್ತರೆ ಮಲ್ಪು. | Add, remove, or reorder sections to reconfigure this text block. | `open_source` (`opus:translatewiki`) |
+| ಈರೆನ ಬೂಕುಗು ಇತ್ತೆದ ವಿಕಿ ಪುಟೊನು ಸೇರಾಲೆ | Add the current wiki page to your book | `open_source` (`opus:translatewiki`) |
+| ಸಾಮಗ್ರಿ | Cargo | `open_source` (`opus:translatewiki`) |
+| ಈರೆನ ಪಂತೊನು ಆಯ್ಕೆ ಮಲ್ಪುಲೆ | Select your contest | `open_source` (`opus:translatewiki`) |
+| ವಾರೋಲು | Weeks | `open_source` (`opus:translatewiki`) |
 | ಸೂಚಕ | Indicators | `open_source` (`opus:translatewiki`) |
-| ಮದ್ಯಪ್ರದೇಶದ ನಾಟಕ ರಂಗೊಗು ಕಾಣಿಕೆ | Contribution to Madhya Pradesh theatre | `open_source` (`opus:wikimedia`) |
-| ಆನ್ಮಿಯೊಡೊನ್ ಚೀನಾಡ್ದ್ ಜಪಾನ್‌ಗ್ ಪರಿಚಯಿಸಾಯಿನ ಕೆಲವು ಜಿಯೋಮ್ಯಾನ್ಸಿದ ಅವಶೇಷೊಲು ಉಂಡು. ಕಿಮೊನ್(kimon) ಸಬ್ದೊ '''ಒಗ್ರೆಸ್ ಗೇಟ್''' ಪನ್ಪುನಒಂಜಿ ವ್ಯಕ್ತಿಗ್ ಏಪೋಲ ಕೆಡುಕ್ ಇಪ್ಪುನ ಎಂಚಿನವೋ ಒಂಜಿ ಪಾತೆರೊನು ಸೂಚಿಸವುಂಡು. ಆಂಡ ಮೂಲ ಅರ್ತೊಡು ಈಶಾನ್ಯ ದಿಕ್ಕ್‌ನ್ ಸೂಚಿಸವುಂಡು. ಉಂದು ಕೇಡ್ ಅತ್ತಂಡ ಹಾಲ್ ಆತ್ಮೊಲೆನ್ ಅಪಾಯಕಾರಿಯಾಯಿನ (ಕೊಂಜಿನ್/Konjin) ದೆತೊನುನವು ಪಂಡ್ದ್ ತೆರಿಯೊನೊಡು.[೧] ಉಂದು ಫೆಂಗ್ ಶೂಯಿದ ಜಪಾನ್‌ದ ಎಗ್ಗೆಲೆಡ್ ಉಂಡು. ಇಂದೆನ್ ಕಾಸೋ/kasō ಪಂಡ್ದ್ ಲೆಪ್ಪುವೆರ್.[೨] ಅತ್ತಂದೆ ನಿಜೊ ಪನ್ಪುಂಡ "ಇಲ್ಲಡೆದ ಶರೀರಶಾಸ್ತ್ರೊ". ಯಿನ್-ಯಾಂಗ್ ನಿಲೆಟ್ ಅತ್ತ್ಂಡ ಆನ್ಮಿಯೋಡೋತ ಪರಿಕಲ್ಪನೆದ ಉದಾರ್ಮೆಗ್ ಕಟಟಗೇಗ್(katatagae) ಕೈತಲ್ದ ಸಂಪರ್ಕೊಡು ಇಪ್ಪುನ ಕಟೈಮಿ ಪಂಡ್‌ದ್ಲಾ ಲೆಪ್ಪುವೆರ್. [೩] ಉಂದು ಹೆಯಾನ್ ಕಾಲೊಡು ಶ್ರೀಮಂತೆರ್ ಮಾತೆರ್ಲಾ ಅಬ್ಯಾಸೊ ಮಲ್ತೊಂದಿತ್ತೆರ್. ಮಾತೆರ್ಲಾ ತೆರಿನ ನಿಸೇದೊ(ಕಿತಾಮಕುರಾ/kitamakura) ನಿಕ್ಲೆನ ತರೆಟ್ ಉತ್ತರೊ ಬರಂದೆ ನಿದ್ರೆ ಮಲ್ಪಿಯರ ಬಲ್ಲಿಂದ್ ಸಲಹೆ ಕೊರ್ಪುಂಡು.[೪] ಆಂಡಲಾ ಇತ್ತೆ ಏರ್ಲಾ ಈ ನಿಸೇದೊನು ಗಂಬೀರವಾದ್ ಕೇನ್ಪೆರ್ ಪನ್ಪಿನವು ಸಂಶಯೊದ ವಿಸಯೊ.[೪] | There is also a Japanese version of Feng Shui known as kasō [ja][10] or literally "house physiognomy". Closely connected is the Yin-yang path or Onmyōdō, and its concepts such as katatagae ["direction changing"] also known as kataimi,[11] which was widely practiced by nobles in the Heian period. A widely known taboo (kitamakura [ja]) advises against sleeping with your head faced north,[12] though it is doubtful if anyone now seriously heeds this prohibition.[12] | `open_source` (`opus:wikimedia`) |
-| ಕಡತಪುದರುಲು ಕನಿಷ್ಟ ಒಂಜಿ ಅಕ್ಷರದವು ಆದಿಪ್ಪೊಡು. | Filenames must be at least one letter. | `open_source` (`opus:translatewiki`) |
-| ಲೇಕನೊದ ಕ್ಯೂಆರ್ ಐಡಿ | Article CurID | `open_source` (`opus:translatewiki`) |
-| ← ಪಿರ | ← Back | `open_source` (`opus:translatewiki`) |
+| ಸಿಸ್ಟಮ್ ಸಂದೇಶೊನು ತೂಲೆ | View the system message | `open_source` (`opus:translatewiki`) |
+| ರಿಷಬ್ ಶೆಟ್ಟಿ ಜುಲೈ ೭,೧೯೮೩ಡ್ ಕರ್ನಾಟಕದ ಉಡುಪಿ ಜಿಲ್ಲೆದ ಕುಂದಾಪುರ ತಾಲೂಕುದ ಕೆರಾಡಿ ಗ್ರಾಮೊಡು ಬಂಟೆರೆನ ಇಲ್ಲಡ್ ಪುಟ್ಟಿಯೆರ್. [೧] [೨] [೩] [೪] ಕರ್ನಾಟಕದ ಉಡುಪಿ ಜಿಲ್ಲೆದ ಕುಂದಾಪುರೊಡ್ದ್ ಶಾಲೆದ ಶಿಕ್ಷಣ ಮಲ್ತೆರ್ ಬೊಕ್ಕ ಬಿ.ಕಾಮ್ ಮಲ್ಪೆರೆ ಬೆಂಗಳೂರುದ ವಿಜಯ ಕಾಲೇಜ್ ಡ್ ಸೇರ್ದೆರ್. ಕುಂದಾಪುರೊಡು ಯಕ್ಷಗಾನ ನಾಟಕ ಮಲ್ತೊಂದು ತನ್ನ ನಾಟಕ ಯಾತ್ರೆನ್ ಸುರು ಮಲ್ತೆರ್ . ಬೆಂಗಳೂರುಡು ಕಲ್ಪುನ ಪೊರ್ತುಡು ನಾಟಕೊಲೆಡ್ ಕ್ರಿಯಾಶೀಲವಾದ್ ಪಾಲ್ ಪಡೆಯೆರ್. ಅರೆನ ಬೇಲೆಗ್ ಆರ್ ಮೆಚ್ಚುಗೆ ಪಡೆಯೆರ್ ಬೊಕ್ಕ ಈ ನಾಟಕೊಲೆಡ್ ಯಶಸ್ಸು ಆರ್ ನಟನೆನ್ ವೃತ್ತಿಪರ ವೃತ್ತಿಯಾದ್ ಮುಂದುವರಿಸೆರೆ ಪ್ರೋತ್ಸಾಹ ಕೊರ್ತೆರ್. ಉಂದೆಡ್ದ್ ಬೊಕ್ಕ ಆರ್ ಪುದರ್ ಬತ್ತಿನಿ[೫] | Rishab Shetty was born on 7 July 1983 in Keradi Village in Kundapura Taluk of Udupi District, Karnataka to a Bunt family.[4][5][6][7] He did his schooling from Kundapura in Udupi district, Karnataka and later joined Vijaya College, Bengaluru to pursue B.Com. He started his theatre journey by doing yakshagana plays in Kundapura. He actively participated in plays while studying in Bengaluru. | `open_source` (`opus:wikimedia`) |
+| ಮಲ್ಲ ಅಕ್ಷರೊಗು | to UPPER CASE | `open_source` (`opus:translatewiki`) |
 
-## Awadhi (`awa`) — 5,649 pairs
+## Awadhi (`awa`) — 4,357 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| आपकै परिचय बदला गवा। | Your credentials have been changed. | `open_source` (`opus:translatewiki`) |
-| मान संख्यात्मक नहीं है | Value not numeric | `open_source` (`opus:translatewiki`) |
-| सबसे पुरान पन्ना | Oldest pages | `open_source` (`opus:translatewiki`) |
-| आपका IP पता बाधित किया जा चुका है क्योंकि यह एक मुक्त प्रतिनिधि है। कृपया आप अपने इंटरनेट सेवा प्रदान करने वाले से या तकनीकी सहायक से सम्पर्क करें अथवा उन्हें इस भयावह सुरक्षा समस्या के बारे में सूचित करें। | Your IP address has been blocked because it is an open proxy. Please contact your Internet service provider or technical support of your organization and inform them of this serious security problem. | `open_source` (`opus:translatewiki`) |
-| ईमेल | Email | `open_source` (`opus:translatewiki`) |
-| नया अवतरण | Latest revision | `open_source` (`opus:translatewiki`) |
-| मूल के रूप मा रक्खैं | Set as default | `open_source` (`opus:translatewiki`) |
-| इ सदस्य कय [[$2\|$3]] कय ज्ञान [[$1\|नाँई]] है (या समझय में बहुत परेशानी होत है)। | This {{GENDER:$4\|user}} has [[$1\|no]] knowledge of [[$2\|$3]] (or understands it with considerable difficulty). | `open_source` (`opus:translatewiki`) |
-| पंजीकृत संपादक जिनका अनुभव "नये संपादक" और "अनुभवी संपादक" के बीच का है। | Registered editors whose experience falls between "Newcomers" and "Experienced users." | `open_source` (`opus:translatewiki`) |
-| लॉग प्रविष्टि $1 कय लिए विवरण | Details for log entry $1 | `open_source` (`opus:translatewiki`) |
+| आप यहि कर्य काम का नाय चलाय सकतें। | You are not allowed to execute this action. | `open_source` (`opus:translatewiki`) |
+| वैश्विक खाता स्थिति: | Global account: | `open_source` (`opus:translatewiki`) |
+| इ पन्ना सुरक्षित है । आप एकर स्रोत देख सका जात है । | This page is protected. You can view its source | `open_source` (`opus:translatewiki`) |
+| खाता निर्माण के प्रकार: | Type of account creation: | `open_source` (`opus:translatewiki`) |
+| अपने हिसाब कै | Custom | `open_source` (`opus:translatewiki`) |
+| कृपया चिन्हित जगह को ठीक कर दुबारा प्रयास करें। | Please correct the marked fields and try again. | `open_source` (`opus:translatewiki`) |
+| दुईठु पुनर्निर्देश | Double redirects | `open_source` (`opus:translatewiki`) |
+| डेटा सञ्चालन कय मिति अव समय | Date and time of data generation | `open_source` (`opus:translatewiki`) |
+| लम्मा पन्ना | Long pages | `open_source` (`opus:translatewiki`) |
+| आई॰डी॰ | ID | `open_source` (`opus:translatewiki`) |
 
 ## Braj (`bra`) — 200 pairs
 
@@ -107,63 +107,63 @@ Format: `Dialect (x) → English`
 | चिंता मत करु, हां इड्के अर्‌को। | Don't worry, I am here. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | नेरति नींद बुरी लेर्‌कोर्? | Did you sleep well last night? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
-## Rajasthani (`raj`) — 238 pairs
+## Rajasthani (`raj`) — 217 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| तनै समज आ र्यो है जो मारो पढ़ावां र्यो हां? | Do you understand what I am teaching? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| मारी माई साऱे गाँवड़ी सौ खप्पणो दाल बाटी चूरमा बणावे। | My mother makes the best dal baati churma in the whole village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| सूरजै डुबै थीं पहैलै आपणै होमवर्को पुरै कर्यो ल्यो. | Finish your homework before sunset. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| अम्हारी फुट्टण अम्हारी जेठी धैअ सारो घररो काम करेली। | In our family, the eldest daughter-in-law does all the household work. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| इण स्रेणी रै मांय स्रेणीबद्ध सदस्यां बतायो है कै $2 भासा रै मांय वांरी प्रवीणता रो स्तर $1 है। | Users in this category indicate they have skill level $1 for language $2. $4 | `open_source` (`opus:translatewiki`) |
+| अमै दो घण्टै मां कामो पुरै कर्यो. | We finished the work in two hours. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| आज काल एक किलो टमाटर कैको पइंदा? | How much does one kilo of tomatoes cost these days? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | कुवें के पास घड़ो साबुत रhenगो. | The pot must stay whole near the well. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| तारो छोटो भाई अज कइं ग्यो? | Where did your younger brother go these days? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| नींली लाठी भी वीरो माणूस मार सक्की है. | Even a weak stick can kill a strong man. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| इण सदस्य रै कनै $3 रो उच्च स्तर रो गियांन है। | This {{GENDER:$4\|user}} has [[$1\|advanced]] knowledge of [[$2\|$3]]. | `open_source` (`opus:translatewiki`) |
-| खीरै चो धीरै चम्मच फेरोवो जो लूँ चो न लगीवै। | Stir the kheer slowly so it doesn't stick to the bottom. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| हूँ हरै साऱै हड़ैयरै सुबै बाजरी नी रोटी सफ़ेद मक्खन अर गुड़ खैणो हो। | We cook bajra roti with white butter and gur every winter morning. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| कैं जावां हो? | Where are you going? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| माई साऱै गाँवै चो दाल बाटी चूरमा बनीडी आखै बनीडी बनीडी बणाडी। | My mother makes the best dal baati churma in the whole village. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| तोंरो परिवार कैवो छै? | How is your family? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| इथेथी नजदीकी बस स्टान्ड कै है? | Where is the nearest bus stand from here? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| के अचार बच्योसी के? | Is there any leftover pickle? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| उदयपुरै खातिर आखरी बस जा चुकी है। | The last bus for Udaipur has already left. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
-## Bhojpuri (`bho`) — 4,547 pairs
+## Bhojpuri (`bho`) — 3,689 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
-| पन्ना संशोधन के हटाईं या वापस ले आईं | Delete and undelete specific revisions of pages | `open_source` (`opus:translatewiki`) |
-| 13 March 2023. | Hollywood Music in Media Awards. Archived from the original on 11 January 2023. Retrieved 18 January 2023. ↑ "38th IDA Documentary Awards Shortlists for Best Features and Shorts". | `open_source` (`opus:wikimedia`) |
-| Retrieved 20 October 2016. | Archived from the original on 1 November 2016. Retrieved 20 October 2016. 1 2 Wilfred Smith (1981). | `open_source` (`opus:wikimedia`) |
-| स्ट्रक्चर | Structure | `open_source` (`opus:translatewiki`) |
-| Retrieved 2008-10-20. | Retrieved 20 October 2008. | `open_source` (`opus:wikimedia`) |
-| विरासत आ स्मारक | Legacy and memorials | `open_source` (`opus:wikimedia`) |
-| प्रूफरीड कइल | Proofread | `open_source` (`opus:translatewiki`) |
-| जनरल | General | `open_source` (`opus:translatewiki`) |
-| संपादन सारांश | Edit summary | `open_source` (`opus:translatewiki`) |
-| कतारबद्ध | Queued | `open_source` (`opus:translatewiki`) |
+| लंबाई: 16.95 किमी | Length: 16.95 km | `open_source` (`opus:wikimedia`) |
+| थावे में एगो रेलवे स्टेशन, थावे जंक्शन बा, जे उत्तर पूर्वी रेलवे के अंतर्गत आवेलाl। ई जंक्शन गोरखपुर से लगभग 71 किमी दूर बाटे। [1] ई गोरखपुर - कप्तानगंज - पड़रौना- सिवान लाइन पर पड़े ला। | Thawe has a railway station, Thawe Junction, which comes under North Eastern Railways. This junction is about 71 km from Gorakhpur.[2] It comes between Gorakhpur - Kaptanganj - Padrauna - Siwan route. | `open_source` (`opus:wikimedia`) |
+| असली नाम | Real name: | `open_source` (`opus:translatewiki`) |
+| छिपावल जाय | Hide | `open_source` (`opus:translatewiki`) |
+| ईमेल पता बदलीं भा हटाईं | Change or remove email address | `open_source` (`opus:translatewiki`) |
+| बुध | Wednesday | `open_source` (`opus:translatewiki`) |
+| मेटाडाटा | Metadata | `open_source` (`opus:translatewiki`) |
+| इरमिंगर सागर समुंदर के धारा महासागरीय गायर भौतिक समुद्र विज्ञान | Irminger Sea Ocean currents Oceanic gyres Physical oceanography | `open_source` (`opus:wikimedia`) |
+| समीक्षा करीं | Review | `open_source` (`opus:translatewiki`) |
+| सौर मान | Saura māna | `open_source` (`opus:wikimedia`) |
 
 ## Kodava (`kfa`) — 199 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
+| ಲೆಕ್ಕ ಎನ್ನಾಂಕು ಕಣ್ಣು ಮುಚ್ಚ್ ನಂಬ್ ಬಡಬೋ. | Don't trust everyone blindly. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಅವನ್ ಬಹಳ ಕೋಪ ಉಂಡು. | He is very angry. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಇನ್ನೆ ದಿನ ಹವಾಮಾನ ಬಹಳ ಚೆಂದ ಉಂಡು. | The weather is very nice today. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಒಂಜೊ ದಿನ ಕೈಲ್ಪೌಡಿ ಹಬ್ಬ ಮಲ್ಪುನಿ. | The Kailpoudi festival is celebrated in the ninth day. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ನನ್ನ ಮನೆ ಕಠಿಣ ಆತಿUndu. | My heart feels heavy. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| ಒಂಚಿ ಕಿಲೊ ದೋಳ್ ಗುತ್ತ್? | How much is one kilo of rice? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ಲಾಯಿಶ್ ಐಟ್ ಐಂಟು ಮುಚ್ಚುನ. | The office closes at five. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ಪೊಸಂಕ ಕಾಡಿಟ್ ರುಚಿ ಉಪ್ಪುಂಡು. | The old betel leaf still carries flavour. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ನವಿಲೆ ಕಿಣಿಸ್ ಬಿತ್ತುನಗ್ ತಯಾರ್ ಉಂಡು. | The paddy field is ready for transplanting. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ಇನ್ನೆ ದೋಳ್ ಅತ್ತ್ಯೆ? | Did you cook rice today? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ನಡೆವುನಿ ಗುಟ್ಟ್ಕ್ ಒಳ್ಳೆ. | Walking is good for the heart. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಒಟ್ಟುಗು ಪೋಲೊ, ಈ ರಸ್ತೆಟ್ ಸುತ್ತು ಬದಪು ಉಂಟು. | Let us go together, it is safer on this road. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಪೆರ್ ಬತ್ತ್ಂಡ್ ಪಕ್ಕೈ ನೀರ್ ಎದ್ ಬತ್ತ್ಂಡ್. | The river water has risen after the rain. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ನೀನ್ ಕಷ್ಟ ಪಟ್ಟ್ ಕಲ್ತುಕೊಲೆ ಪಡೊಮ್. | You should study hard. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ನಿನ್ನ ಮನೆ ಲರ್ತ್ ಸೊಮ್ಮ. | Speak from your heart. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| ಉದಾವುಟು ನಮ್ಮ ಸುರುವು ಉಪ್ಪುನಿ. | We have to meet on Sunday. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
 ## Pali (`pli`) — 202 pairs
 
 | Source (`x`) | Target (`English`) | Origin |
 | :--- | :--- | :--- |
+| Samatasāliṅga āhāro kāyaṃallaṃ karoti. | A balanced diet keeps the body strong. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| Mā tena pathena gaccho, setu bhinno hoti. | Do not go that way, the bridge is broken. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| Dhaññaṃ khettesu sippaṃ hoti. | The harvest is ready in the field. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| mā socayi, sabbaṃ kalyāṇaṃ bhavissati. | Don't be sad, everything will be all right. | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| kissaṃ tvamimaṃ vikkhittosi? | Why are you so anxious? | `llm_synthetic` (`local_llm:qwen4-codex`) |
+| Kiṃ idaṃ samayaṃ? | What time is it now? | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | Esu sopassa raso bahū sādhu. | The soup tastes very good. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | ahānaṃ maññe āryānaṃ mettaṃ sahajātanti. | I believe that kindness is the nature of the noble ones. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | Gamiko jirassa purisassa maghapathaṁ pucchi. | The traveller asked the way from an old man. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 | Phalena eva rukkho jānāti. | The tree is known by its fruit. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Ñātipi sīsireṇa saddhiṃ na samam gacchati; madhuraṃ ñāyakaraṇīyaṃ. | Blood is thicker than water. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Ārogo ca sukhi ca ahosi ciraṃ ṭhito hotu. | May you be well and happy. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Mama mātā pavākaṃ karoti, so bahū laḷḷū hoti. | My mother makes delicious rice pudding. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Kiṃ nāma tassa te? | What is your name? | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Vassanā paṭhamāṃ ohāro uccaro hoti. | The crops grow tall after the rain. | `llm_synthetic` (`local_llm:qwen4-codex`) |
-| Meṃ matthakaṃ vedayati. | My head hurts. | `llm_synthetic` (`local_llm:qwen4-codex`) |
 
