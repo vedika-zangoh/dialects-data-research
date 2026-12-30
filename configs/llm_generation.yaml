@@ -1,0 +1,23 @@
+# Configuration for Tier 3: Dictionary-grounded local LLM synthetic data generation
+
+provider: ollama
+base_url: http://localhost:11434/v1
+model: qwen2.5:7b-instruct  # Adjust based on locally available Ollama models
+
+generation:
+  temperature: 0.4
+  top_p: 0.9
+  max_tokens: 512
+  batch_size: 10
+  sentences_per_entry: 2
+  max_retries: 3
+
+direction:
+  generate_as: "en->x"
+  final_output: "x->en"
+
+quality_filters:
+  min_chars: 4
+  max_chars: 500
+  require_dictionary_term: true
+  reject_identical_source_target: true

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Data (ignore large raw/interim dumps; keep processed stats & small files or track via git-lfs if needed)
+data/01_raw/*/*
+!data/01_raw/*/.gitkeep
+data/03_interim/*
+!data/03_interim/.gitkeep
+data/04_processed/combined/*.parquet
+data/04_processed/combined/*.jsonl
+data/04_processed/by_dialect/*.jsonl
+
+# Logs & caches
+logs/*.log
+logs/*.json
+.cache/
+huggingface_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

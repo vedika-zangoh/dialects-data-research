@@ -1,0 +1,19 @@
+# Core data & Hugging Face
+datasets>=2.20.0
+huggingface-hub>=0.23.0
+pandas>=2.2.0
+pyarrow>=16.0.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# Scraping & HTTP
+requests>=2.32.0
+beautifulsoup4>=4.12.3
+lxml>=5.2.0
+
+# Text normalization & validation
+regex>=2024.5.15
+ftfy>=6.2.0
+
+# Local LLM client (OpenAI-compatible / Ollama)
+openai>=1.35.0

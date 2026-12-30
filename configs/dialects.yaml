@@ -1,0 +1,98 @@
+# Master registry of target dialects for parallel data collection (x -> English)
+
+target_language:
+  name: English
+  iso_639_3: eng
+  iso_639_1: en
+
+dialects:
+  - name: Bundeli
+    slug: bundeli_bns
+    iso_639_3: bns
+    family: Indo-Aryan
+    primary_scripts: [Devanagari]
+    alternate_names: [Bundelkhandi]
+    expected_tier: low
+
+  - name: Magahi
+    slug: magahi_mag
+    iso_639_3: mag
+    family: Indo-Aryan
+    primary_scripts: [Devanagari]
+    alternate_names: [Magadhi]
+    expected_tier: medium
+
+  - name: Sora
+    slug: sora_srb
+    iso_639_3: srb
+    family: Austroasiatic (Munda)
+    primary_scripts: [Sorang Sompeng, Odia, Latin, Telugu]
+    alternate_names: [Savara, Saora]
+    expected_tier: very_low
+
+  - name: Tulu
+    slug: tulu_tcy
+    iso_639_3: tcy
+    family: Dravidian
+    primary_scripts: [Kannada, Tigalari, Latin]
+    alternate_names: [Tuluva]
+    expected_tier: medium
+
+  - name: Awadhi
+    slug: awadhi_awa
+    iso_639_3: awa
+    family: Indo-Aryan
+    primary_scripts: [Devanagari]
+    alternate_names: [Avadhi]
+    expected_tier: medium
+
+  - name: Braj
+    slug: braj_bra
+    iso_639_3: bra
+    family: Indo-Aryan
+    primary_scripts: [Devanagari]
+    alternate_names: [Braj Bhasha, Brij]
+    expected_tier: low
+
+  - name: Gondi
+    slug: gondi_gon
+    iso_639_3: gon
+    related_codes: [gno, esg, wsg]
+    family: Dravidian
+    primary_scripts: [Devanagari, Telugu, Masaram Gondi, Gunjala Gondi]
+    alternate_names: [Northern Gondi, Southern Gondi, Adilabad Gondi]
+    expected_tier: low
+
+  - name: Rajasthani
+    slug: rajasthani_raj
+    iso_639_3: raj
+    related_codes: [mwr, mtr, dhd, rwr, bgq, hoj]
+    family: Indo-Aryan
+    primary_scripts: [Devanagari]
+    alternate_names: [Marwari, Mewari, Dhundari]
+    expected_tier: medium
+
+  - name: Bhojpuri
+    slug: bhojpuri_bho
+    iso_639_3: bho
+    family: Indo-Aryan
+    primary_scripts: [Devanagari]
+    alternate_names: []
+    expected_tier: high
+
+  - name: Kodava
+    slug: kodava_kfa
+    iso_639_3: kfa
+    family: Dravidian
+    primary_scripts: [Kannada, Latin]
+    alternate_names: [Coorgi, Kodagu, Kodava Takk]
+    expected_tier: very_low
+
+  - name: Pali
+    slug: pali_pli
+    iso_639_3: pli
+    iso_639_1: pi
+    family: Indo-Aryan (Classical)
+    primary_scripts: [Devanagari, Latin, Sinhala, Thai, Myanmar]
+    alternate_names: [Pāli]
+    expected_tier: high
